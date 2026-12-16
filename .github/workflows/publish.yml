@@ -1,0 +1,41 @@
+# Puts news.json on the "live" release. The app reads it from there because release downloads are not held
+# in a cache for minutes the way GitHub Pages and raw files are.
+name: publish
+
+on:
+  push:
+    branches: [main]
+    paths: [news.json]
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+# Never stop an upload halfway. If several pushes wait, only the newest one runs.
+concurrency:
+  group: publish
+  cancel-in-progress: false
+
+jobs:
+  publish:
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    env:
+      GH_TOKEN: ${{ github.token }}
+      REPO: ${{ github.repository }}
+    steps:
+      - name: Upload
+        run: |
+          set -eu
+          # The newest list, even if this run waited behind another one.
+          gh api "repos/$REPO/contents/news.json?ref=main" -H 'Accept: application/vnd.github.raw+json' > news.next.json
+          jq -e '.version == 1 and (.items | type == "array")' news.next.json > /dev/null
+          gh release view live --repo "$REPO" > /dev/null 2>&1 ||
+            gh release create live --repo "$REPO" --title "Live list" --notes "The current news list. Replaced automatically."
+          gh release upload live news.next.json --repo "$REPO" --clobber
+          # Swap by renaming, so the list is missing only for a moment.
+          assets=$(gh api "repos/$REPO/releases/tags/live" --jq '.assets')
+          old=$(printf %s "$assets" | jq -r '.[] | select(.name == "news.json") | .id')
+          new=$(printf %s "$assets" | jq -r '.[] | select(.name == "news.next.json") | .id')
+          [ -z "$old" ] || gh api -X DELETE "repos/$REPO/releases/assets/$old"
+          gh api -X PATCH "repos/$REPO/releases/assets/$new" -f name=news.json > /dev/null
