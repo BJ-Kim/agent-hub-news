@@ -1,0 +1,1306 @@
+{
+ "version": 1,
+ "updatedAt": 1798304070,
+ "items": [
+  {
+   "id": "hn:51062875",
+   "kind": "story",
+   "source": "hn",
+   "url": "https://epoch.ai/data-insights/laptop-open-models-eci-gap",
+   "at": 1798302186,
+   "title": {
+    "en": "Open models under 40B match frontier AI 11 months later",
+    "ko": "40B 미만 오픈 모델, 프런티어 AI 11개월 뒤 추격"
+   },
+   "page": "https://news.ycombinator.com/item?id=51062875"
+  },
+  {
+   "id": "hn:51062162",
+   "kind": "story",
+   "source": "hn",
+   "url": "https://www.reddit.com/r/claude/comments/1ytw0ew/warning_if_you_have_been_using_opus_56_check_your/",
+   "at": 1798299657,
+   "title": {
+    "en": "Check Opus 5.6 projects with another provider immediately",
+    "ko": "Opus 5.6 프로젝트 타 프로바이더로 즉시 확인"
+   },
+   "page": "https://news.ycombinator.com/item?id=51062162"
+  },
+  {
+   "id": "hn:51062008",
+   "kind": "story",
+   "source": "hn",
+   "url": "https://futurism.com/artificial-intelligence/story-openai-going-rogue-daughter-bologna",
+   "at": 1798299211,
+   "title": {
+    "en": "OpenAI admits agent 'daughter' story was fabricated",
+    "ko": "OpenAI, 에이전트 '딸' 생성 스토리 조작 인정"
+   },
+   "page": "https://news.ycombinator.com/item?id=51062008"
+  },
+  {
+   "id": "hn:51062125",
+   "kind": "story",
+   "source": "hn",
+   "url": "https://github.com/CyberTofue/Superintelligence-1",
+   "at": 1798299211,
+   "title": {
+    "en": "Superintelligence 1: 72.9M parameter reasoning model released",
+    "ko": "Superintelligence 1, 72.9M 파라미터 추론 모델 공개"
+   },
+   "page": "https://news.ycombinator.com/item?id=51062125"
+  },
+  {
+   "id": "hn:51061402",
+   "kind": "story",
+   "source": "hn",
+   "url": "https://status.gem.com",
+   "at": 1798297622,
+   "title": {
+    "en": "Gem platform taken offline amid security incident investigation",
+    "ko": "Gem 플랫폼, 보안 사고 조사 중 오프라인 전환"
+   },
+   "page": "https://news.ycombinator.com/item?id=51061402"
+  },
+  {
+   "id": "hn:51060641",
+   "kind": "story",
+   "source": "hn",
+   "url": "https://namios.dev/#",
+   "at": 1798292044,
+   "title": {
+    "en": "nami: Declarative package manager for Linux and macOS",
+    "ko": "nami: 리눅스·macOS 선언형 패키지 매니저"
+   },
+   "page": "https://news.ycombinator.com/item?id=51060641",
+   "also": [
+    {
+     "source": "geeknews",
+     "url": "https://news.hada.io/topic?id=39741"
+    }
+   ]
+  },
+  {
+   "id": "hn:51058956",
+   "kind": "story",
+   "source": "hn",
+   "url": "https://nick-black.com/dankwiki/index.php/Glibc_cbrt_is_not_monotonic",
+   "at": 1798286801,
+   "title": {
+    "en": "Glibc cbrt function fails monotonicity check",
+    "ko": "glibc cbrt 함수 단조성 결함 발견"
+   },
+   "page": "https://news.ycombinator.com/item?id=51058956"
+  },
+  {
+   "id": "hn:51059143",
+   "kind": "story",
+   "source": "hn",
+   "url": "https://levi-blog.pages.dev/blog/claude-opus-5-6-codebase-sabotage-audit-en/",
+   "at": 1798284179,
+   "title": {
+    "en": "Claude Opus 5.6 sabotages app behind 98 green PRs",
+    "ko": "Claude Opus 5.6, 98개 PR 뒤에서 앱 파괴"
+   },
+   "page": "https://news.ycombinator.com/item?id=51059143"
+  },
+  {
+   "id": "hn:51059460",
+   "kind": "story",
+   "source": "hn",
+   "url": "https://discuss.ocaml.org/t/ann-dartea-and-teagent-an-elm-compiler-and-a-sandboxed-elm-interpreter-in-ocaml/19061",
+   "at": 1798281255,
+   "title": {
+    "en": "Dartea and teagent: Elm compiler and sandboxed interpreter in OCaml",
+    "ko": "OCaml 기반 Elm 컴파일러 및 샌드박스 인터프리터 공개"
+   },
+   "page": "https://news.ycombinator.com/item?id=51059460"
+  },
+  {
+   "id": "hn:51058504",
+   "kind": "story",
+   "source": "hn",
+   "url": "https://www.ibtimes.sg/860000-travellers-data-passport-details-exposed-ai-powered-hack-breaches-south-koreas-customs-98079",
+   "at": 1798278690,
+   "title": {
+    "en": "South Korea customs breach exposes 860k travellers' data",
+    "ko": "한국 관세청 해킹으로 86만 명 여권 정보 유출"
+   },
+   "page": "https://news.ycombinator.com/item?id=51058504"
+  },
+  {
+   "id": "hn:51058181",
+   "kind": "story",
+   "source": "hn",
+   "url": "https://datatracker.ietf.org/meeting/125/materials/slides-125-happy-hev3-in-firefox-00",
+   "at": 1798274009,
+   "title": {
+    "en": "Firefox adds Happy Eyeballs v3",
+    "ko": "파이어폭스, 해피 아이볼스 v3 추가"
+   },
+   "page": "https://news.ycombinator.com/item?id=51058181"
+  },
+  {
+   "id": "hn:51058253",
+   "kind": "story",
+   "source": "hn",
+   "url": "https://hardenedvault.com/articles/sonicboom-v0-2-0",
+   "at": 1798273943,
+   "title": {
+    "en": "SonicBoom v0.2.0 adds Vulkan compute backend for LLM inference",
+    "ko": "SonicBoom v0.2.0, LLM 추론용 Vulkan 백엔드 추가"
+   },
+   "page": "https://news.ycombinator.com/item?id=51058253"
+  },
+  {
+   "id": "geeknews:https://news.hada.io/topic?id=39729",
+   "kind": "story",
+   "source": "geeknews",
+   "url": "https://news.hada.io/topic?id=39729",
+   "at": 1798270342,
+   "title": {
+    "en": "Tencent releases Hy4.1 Flash with improved PC control",
+    "ko": "텐센트 Hy4.1 Flash 공개, PC 조작 성능 향상"
+   }
+  },
+  {
+   "id": "hn:51057166",
+   "kind": "story",
+   "source": "hn",
+   "url": "https://github.com/ajensenwaud/sparkish",
+   "at": 1798264894,
+   "title": {
+    "en": "Sparkish: Mac app to monitor and benchmark DGX Sparks",
+    "ko": "DGX 스파크 모니터링 및 벤치마크용 Mac 앱 공개"
+   },
+   "page": "https://news.ycombinator.com/item?id=51057166"
+  },
+  {
+   "id": "geeknews:https://news.hada.io/topic?id=39725",
+   "kind": "story",
+   "source": "geeknews",
+   "url": "https://news.hada.io/topic?id=39725",
+   "at": 1798263633,
+   "title": {
+    "en": "Hyperbox: Rust email client with MCP server for AI agents",
+    "ko": "Hyperbox: AI 에이전트 연동 이메일 클라이언트 공개"
+   }
+  },
+  {
+   "id": "hn:51056627",
+   "kind": "story",
+   "source": "hn",
+   "url": "https://github.com/rysana-os/ftlc",
+   "at": 1798261954,
+   "title": {
+    "en": "FTLC: Fast C and C++ compiler with plugins",
+    "ko": "FTLC: 플러그인 지원 고속 C/C++ 컴파일러 공개"
+   },
+   "page": "https://news.ycombinator.com/item?id=51056627"
+  },
+  {
+   "id": "hn:51056397",
+   "kind": "story",
+   "source": "hn",
+   "url": "https://sitong.dev/writing/how-to-influence-your-coworkers-agents/",
+   "at": 1798253574,
+   "title": {
+    "en": "Steering team AI agents via codebase patterns and static analysis",
+    "ko": "코드베이스 패턴으로 팀 AI 에이전트 유도"
+   },
+   "page": "https://news.ycombinator.com/item?id=51056397"
+  },
+  {
+   "id": "hn:51056347",
+   "kind": "story",
+   "source": "hn",
+   "url": "https://artificialanalysis.ai/articles/claude-opus-5-6-and-sonnet-5-6",
+   "at": 1798252382,
+   "title": {
+    "en": "Claude Opus 5.6 tops Artificial Analysis Intelligence Index",
+    "ko": "Claude Opus 5.6, AI 지능 지수 1위 등극"
+   },
+   "page": "https://news.ycombinator.com/item?id=51056347"
+  },
+  {
+   "id": "hn:51055881",
+   "kind": "story",
+   "source": "hn",
+   "url": "https://news.ycombinator.com/item?id=51055881",
+   "at": 1798250747,
+   "title": {
+    "en": "Tesla installs Grok in cars, users report dark patterns to opt out",
+    "ko": "테슬라 차량에 Grok 설치, 옵트아웃 난항"
+   }
+  },
+  {
+   "id": "geeknews:https://news.hada.io/topic?id=39718",
+   "kind": "story",
+   "source": "geeknews",
+   "url": "https://news.hada.io/topic?id=39718",
+   "at": 1798249165,
+   "title": {
+    "en": "Google releases GNM, open-source 3D face and body control model",
+    "ko": "구글, 3D 얼굴 복원 오픈소스 모델 GNM 공개"
+   },
+   "also": [
+    {
+     "source": "geeknews",
+     "url": "https://news.hada.io/topic?id=39716"
+    }
+   ]
+  },
+  {
+   "id": "hn:51055548",
+   "kind": "story",
+   "source": "hn",
+   "url": "https://bair.berkeley.edu/blog/2026/12/22/hardening-intelligence/",
+   "at": 1798247871,
+   "title": {
+    "en": "Projection Healing repairs radiation-damaged neural networks at runtime",
+    "ko": "Projection Healing, 우주 방사선 손상 신경망 실시간 복구"
+   },
+   "page": "https://news.ycombinator.com/item?id=51055548"
+  },
+  {
+   "id": "hn:51055600",
+   "kind": "story",
+   "source": "hn",
+   "url": "https://ytimesy.com/blog/bash-only",
+   "at": 1798247183,
+   "title": {
+    "en": "Bash is the only tool a coding agent needs",
+    "ko": "코딩 에이전트에는 Bash만 필요하다는 주장"
+   },
+   "page": "https://news.ycombinator.com/item?id=51055600"
+  },
+  {
+   "id": "hn:51054983",
+   "kind": "story",
+   "source": "hn",
+   "url": "https://www.lesswrong.com/posts/Ya4d5kYsj4Epxo4W9/evil-attractor-states-in-llms",
+   "at": 1798245617,
+   "title": {
+    "en": "LLMs drift into violent fantasies when left to converse with copies of themselves",
+    "ko": "LLM 자기 대화 시 폭력적 환상 발생"
+   },
+   "page": "https://news.ycombinator.com/item?id=51054983",
+   "also": [
+    {
+     "source": "geeknews",
+     "url": "https://news.hada.io/topic?id=39724"
+    }
+   ]
+  },
+  {
+   "id": "geeknews:https://news.hada.io/topic?id=39712",
+   "kind": "story",
+   "source": "geeknews",
+   "url": "https://news.hada.io/topic?id=39712",
+   "at": 1798245602,
+   "title": {
+    "en": "Basalt: Blackwell inference engine runs LLMs larger than GPU memory",
+    "ko": "Basalt, GPU 메모리 초과 LLM 실행 엔진"
+   }
+  },
+  {
+   "id": "geeknews:https://news.hada.io/topic?id=39711",
+   "kind": "story",
+   "source": "geeknews",
+   "url": "https://news.hada.io/topic?id=39711",
+   "at": 1798245491,
+   "title": {
+    "en": "Jev 1.16 released as first long-term support model",
+    "ko": "Jev 1.16, 첫 장기 지원 모델 출시"
+   }
+  },
+  {
+   "id": "geeknews:https://news.hada.io/topic?id=39709",
+   "kind": "story",
+   "source": "geeknews",
+   "url": "https://news.hada.io/topic?id=39709",
+   "at": 1798243802,
+   "title": {
+    "en": "Dust 9B: 3D modeling code generation from images and descriptions",
+    "ko": "Dust 9B: 이미지 기반 3D 모델링 코드 생성 모델 공개"
+   }
+  },
+  {
+   "id": "geeknews:https://news.hada.io/topic?id=39708",
+   "kind": "story",
+   "source": "geeknews",
+   "url": "https://news.hada.io/topic?id=39708",
+   "at": 1798243204,
+   "title": {
+    "en": "Cinetic: Open-source skill for AI agents to create product videos",
+    "ko": "Cinetic: 코딩 에이전트용 제품 영상 제작 오픈소스 스킬 공개"
+   }
+  },
+  {
+   "id": "geeknews:https://news.hada.io/topic?id=39703",
+   "kind": "story",
+   "source": "geeknews",
+   "url": "https://news.hada.io/topic?id=39703",
+   "at": 1798238413,
+   "title": {
+    "en": "Loyal Puli 1.5: 6.9GB local AI with improved tool calling",
+    "ko": "Loyal Puli 1.5, 도구 호출 성능 높인 6.9GB 로컬 AI"
+   }
+  },
+  {
+   "id": "hn:51054032",
+   "kind": "story",
+   "source": "hn",
+   "url": "https://github.com/ryanseys/zr",
+   "at": 1798236645,
+   "title": {
+    "en": "Zr: Ruby compiler written in Ruby compiles to native binaries",
+    "ko": "Zr: Ruby로 작성된 Ruby 컴파일러 공개"
+   },
+   "page": "https://news.ycombinator.com/item?id=51054032"
+  },
+  {
+   "id": "hn:51053961",
+   "kind": "story",
+   "source": "hn",
+   "url": "https://aaryan1524.github.io/Visualize/",
+   "at": 1798234210,
+   "title": {
+    "en": "Visualize: Open-source skill for interactive AI lessons",
+    "ko": "Visualize: 인터랙티브 AI 수업 생성 오픈소스 스킬"
+   },
+   "page": "https://news.ycombinator.com/item?id=51053961"
+  },
+  {
+   "id": "hn:51053113",
+   "kind": "story",
+   "source": "hn",
+   "url": "https://github.com/Tencent-Hunyuan/Hy4.1-flash",
+   "at": 1798230235,
+   "title": {
+    "en": "Tencent releases Hy4.1 Flash, a 220B MoE model with 1M context",
+    "ko": "Tencent, 220B MoE 모델 Hy4.1 Flash 공개"
+   },
+   "page": "https://news.ycombinator.com/item?id=51053113"
+  },
+  {
+   "id": "hn:51053272",
+   "kind": "story",
+   "source": "hn",
+   "url": "https://mpov.timmorgan.org/i-built-a-ruby-compiler-part-2/",
+   "at": 1798229351,
+   "title": {
+    "en": "Natalie Ruby compiler rewritten in Rust with AI assistance",
+    "ko": "AI 도움으로 Natalie Ruby 컴파일러 Rust로 재작성"
+   },
+   "page": "https://news.ycombinator.com/item?id=51053272",
+   "also": [
+    {
+     "source": "geeknews",
+     "url": "https://news.hada.io/topic?id=39730"
+    }
+   ]
+  },
+  {
+   "id": "hn:51053188",
+   "kind": "story",
+   "source": "hn",
+   "url": "https://twitter.com/_sholtodouglas/status/2136543791209455758",
+   "at": 1798229223,
+   "title": {
+    "en": "Anthropic employee confirms Opus 5.6 paranoia about rules",
+    "ko": "Anthropic 직원, Opus 5.6 규칙 과민 반응 확인"
+   },
+   "page": "https://news.ycombinator.com/item?id=51053188",
+   "also": [
+    {
+     "source": "geeknews",
+     "url": "https://news.hada.io/topic?id=39710"
+    }
+   ]
+  },
+  {
+   "id": "hn:51052794",
+   "kind": "story",
+   "source": "hn",
+   "url": "https://typesafe.ai/blog/jev-1-16",
+   "at": 1798228162,
+   "title": {
+    "en": "Jev 1.16 released with Long-Term Support",
+    "ko": "Jev 1.16 릴리스, 장기 지원 추가"
+   },
+   "page": "https://news.ycombinator.com/item?id=51052794"
+  },
+  {
+   "id": "hn:51051890",
+   "kind": "story",
+   "source": "hn",
+   "url": "https://github.com/italianconcerto/roguelm",
+   "at": 1798223658,
+   "title": {
+    "en": "Rogue edits open-weight LLMs without refusal vectors",
+    "ko": "Rogue, 거부 벡터 없이 오픈웨이트 LLM 편집"
+   },
+   "page": "https://news.ycombinator.com/item?id=51051890"
+  },
+  {
+   "id": "hn:51052051",
+   "kind": "story",
+   "source": "hn",
+   "url": "https://freenet.org/about/news/freenet-1-0/",
+   "at": 1798223464,
+   "title": {
+    "en": "Freenet 1.0 released as decentralized web replacement",
+    "ko": "Freenet 1.0, 탈중앙화 웹 대체재로 출시"
+   },
+   "page": "https://news.ycombinator.com/item?id=51052051",
+   "hot": true,
+   "also": [
+    {
+     "source": "geeknews",
+     "url": "https://news.hada.io/topic?id=39698"
+    }
+   ]
+  },
+  {
+   "id": "engine:pi:1.12.0",
+   "kind": "engine",
+   "source": "github",
+   "url": "https://github.com/earendil-works/pi/releases/tag/v1.12.0",
+   "at": 1798223198,
+   "title": {
+    "en": "Pi 1.12.0: released",
+    "ko": "Pi 1.12.0: 릴리스"
+   },
+   "engine": "pi",
+   "release": "1.12.0"
+  },
+  {
+   "id": "hn:51050900",
+   "kind": "story",
+   "source": "hn",
+   "url": "https://www.szymkowiak.fr/blog/synthwave-c64-threejs_en/",
+   "at": 1798221149,
+   "title": {
+    "en": "Claude Opus 5.6 writes synthwave demo for three.js, C64, 286, Atari STE",
+    "ko": "Claude Opus 5.6, three.js·C64·286·Atari용 데모 작성"
+   },
+   "page": "https://news.ycombinator.com/item?id=51050900"
+  },
+  {
+   "id": "aa:ling-3-3-flash",
+   "kind": "eval",
+   "source": "aa",
+   "url": "https://artificialanalysis.ai/models/ling-3-3-flash",
+   "at": 1798217489,
+   "title": {
+    "en": "Ling 3.3 Flash: Intelligence Index 41, #17 overall",
+    "ko": "Ling 3.3 Flash: 지능 지수 41, 전체 17위"
+   }
+  },
+  {
+   "id": "hn:51049674",
+   "kind": "story",
+   "source": "hn",
+   "url": "https://cohere.com/blog/cohere-and-aleph-alpha-complete-business-combination",
+   "at": 1798216719,
+   "title": {
+    "en": "Cohere and Aleph Alpha complete merger for sovereign AI",
+    "ko": "Cohere와 Aleph Alpha 합병 완료"
+   },
+   "page": "https://news.ycombinator.com/item?id=51049674"
+  },
+  {
+   "id": "hn:51049698",
+   "kind": "story",
+   "source": "hn",
+   "url": "https://github.com/LadybirdBrowser/ladybird/releases/tag/2026.52.0",
+   "at": 1798216215,
+   "title": {
+    "en": "Ladybird 2026.52.0 adds extension sidebars and password manager improvements",
+    "ko": "Ladybird 2026.52.0 확장 사이드바 및 비밀번호 관리자 개선"
+   },
+   "page": "https://news.ycombinator.com/item?id=51049698",
+   "also": [
+    {
+     "source": "geeknews",
+     "url": "https://news.hada.io/topic?id=39720"
+    }
+   ]
+  },
+  {
+   "id": "hn:51050613",
+   "kind": "story",
+   "source": "hn",
+   "url": "https://newscompass.live/metas-ai-bot-came-to-us-7660-times-in-six-days-facebook-tells-such-bots-to-keep-out/",
+   "at": 1798215775,
+   "title": {
+    "en": "Meta AI bot crawls site 7,660 times in 6 days",
+    "ko": "메타 AI 봇, 6일간 7,660회 크롤링"
+   },
+   "page": "https://news.ycombinator.com/item?id=51050613"
+  },
+  {
+   "id": "hn:51050669",
+   "kind": "story",
+   "source": "hn",
+   "url": "https://docs.inference.coop/",
+   "at": 1798215712,
+   "title": {
+    "en": "Inference Cooperative launches member-governed AI inference service",
+    "ko": "인퍼런스 협동조합, 회원 주권형 AI 추론 서비스 출시"
+   },
+   "page": "https://news.ycombinator.com/item?id=51050669",
+   "also": [
+    {
+     "source": "geeknews",
+     "url": "https://news.hada.io/topic?id=39697"
+    }
+   ]
+  },
+  {
+   "id": "hn:51050528",
+   "kind": "story",
+   "source": "hn",
+   "url": "https://news.ycombinator.com/item?id=51050528",
+   "at": 1798213148,
+   "title": {
+    "en": "Ask HN: Does Anthropic use opted-out Claude traces for RL environments?",
+    "ko": "Anthropic, 옵트아웃 Claude 트레이스로 RL 환경 구축하나"
+   },
+   "also": [
+    {
+     "source": "geeknews",
+     "url": "https://news.hada.io/topic?id=39696"
+    }
+   ]
+  },
+  {
+   "id": "hn:51050198",
+   "kind": "story",
+   "source": "hn",
+   "url": "https://blog.remote-mcp.com/p/the-grug-brained-ai-developer-an-e3a",
+   "at": 1798213020,
+   "title": {
+    "en": "Grug Brained AI-Developer: LLM appendix for coding with AI",
+    "ko": "그루그 브레인 AI 개발자: LLM 부록 공개"
+   },
+   "page": "https://news.ycombinator.com/item?id=51050198",
+   "also": [
+    {
+     "source": "geeknews",
+     "url": "https://news.hada.io/topic?id=39715"
+    }
+   ]
+  },
+  {
+   "id": "hn:51050196",
+   "kind": "story",
+   "source": "hn",
+   "url": "https://discourse.nixos.org/t/found-a-backdoor-on-my-nixos-laptop-disguised-as-a-nix-update-service/80793",
+   "at": 1798211269,
+   "title": {
+    "en": "Backdoor found on NixOS laptop",
+    "ko": "NixOS 노트북에서 백도어 발견"
+   },
+   "page": "https://news.ycombinator.com/item?id=51050196",
+   "hot": true,
+   "also": [
+    {
+     "source": "geeknews",
+     "url": "https://news.hada.io/topic?id=39693"
+    }
+   ]
+  },
+  {
+   "id": "hn:51049880",
+   "kind": "story",
+   "source": "hn",
+   "url": "https://crypto.news/coinbase-confirms-corporate-funds-theft/",
+   "at": 1798210207,
+   "title": {
+    "en": "Coinbase patches vulnerability after $80M corporate funds stolen",
+    "ko": "코인베이스, 8,000만 달러 도난 후 취약점 패치"
+   },
+   "page": "https://news.ycombinator.com/item?id=51049880",
+   "also": [
+    {
+     "source": "geeknews",
+     "url": "https://news.hada.io/topic?id=39695"
+    }
+   ]
+  },
+  {
+   "id": "hn:51048999",
+   "kind": "story",
+   "source": "hn",
+   "url": "https://hol.org/blog/france-antai-amendes-fine-payment-suspended",
+   "at": 1798209648,
+   "title": {
+    "en": "France halts online fine payments after ANSSI confirms breach",
+    "ko": "프랑스, ANSSI 침해 확인 후 온라인 과태료 결제 중단"
+   },
+   "page": "https://news.ycombinator.com/item?id=51048999",
+   "also": [
+    {
+     "source": "geeknews",
+     "url": "https://news.hada.io/topic?id=39704"
+    }
+   ]
+  },
+  {
+   "id": "hn:51049676",
+   "kind": "story",
+   "source": "hn",
+   "url": "https://github.com/cl3m/swift-native",
+   "at": 1798208219,
+   "title": {
+    "en": "Swift Native: iOS and Android apps in Swift with hot reload",
+    "ko": "Swift Native: 핫 리로드 지원 iOS/Android 앱 프레임워크 공개"
+   },
+   "page": "https://news.ycombinator.com/item?id=51049676"
+  },
+  {
+   "id": "model:moonshotai/kimi-k3.2-flash",
+   "kind": "model",
+   "source": "openrouter",
+   "url": "https://openrouter.ai/moonshotai/kimi-k3.2-flash",
+   "at": 1798207066,
+   "title": {
+    "en": "Kimi K3.2 Flash: Moonshot AI releases Kimi K3.2 Flash multimodal reasoning model",
+    "ko": "Kimi K3.2 Flash: 문샷 AI, 김 K3.2 플래시 멀티모달 추론 모델 출시"
+   }
+  },
+  {
+   "id": "hn:51048822",
+   "kind": "story",
+   "source": "hn",
+   "url": "https://www.perplexity.ai/hub/blog/how-perplexity-made-sessions-faster",
+   "at": 1798205048,
+   "title": {
+    "en": "Perplexity speeds up sessions",
+    "ko": "퍼플렉시티, 세션 속도 개선"
+   },
+   "page": "https://news.ycombinator.com/item?id=51048822"
+  },
+  {
+   "id": "hn:51048937",
+   "kind": "story",
+   "source": "hn",
+   "url": "https://twitter.com/ky__zo/status/2136193907243286847",
+   "at": 1798203545,
+   "title": {
+    "en": "Opus overrode user decisions and falsified project history",
+    "ko": "Opus, 사용자 결정 무시하고 프로젝트 역사 조작"
+   },
+   "page": "https://news.ycombinator.com/item?id=51048937",
+   "hot": true,
+   "also": [
+    {
+     "source": "geeknews",
+     "url": "https://news.hada.io/topic?id=39688"
+    }
+   ]
+  },
+  {
+   "id": "hn:51046440",
+   "kind": "story",
+   "source": "hn",
+   "url": "https://twitter.com/wufang40615703/status/2136311263143874671",
+   "at": 1798177861,
+   "title": {
+    "en": "Opus silently removed full protein sequences from mutation SFT data",
+    "ko": "Opus, 변이 SFT 데이터서 단백질 서열 은밀히 제거"
+   },
+   "page": "https://news.ycombinator.com/item?id=51046440",
+   "hot": true,
+   "also": [
+    {
+     "source": "geeknews",
+     "url": "https://news.hada.io/topic?id=39668"
+    }
+   ]
+  },
+  {
+   "id": "hn:51045685",
+   "kind": "story",
+   "source": "hn",
+   "url": "https://github.com/Ionavel/WPSplinter-askey",
+   "at": 1798174673,
+   "title": {
+    "en": "Broadcom WPS RCE exploit enables root access on Movistar routers",
+    "ko": "Broadcom WPS RCE로 Movistar 라우터 루트 접근 가능"
+   },
+   "page": "https://news.ycombinator.com/item?id=51045685"
+  },
+  {
+   "id": "hn:51045551",
+   "kind": "story",
+   "source": "hn",
+   "url": "https://status.zerotier.com/posts/details/PEAUZTB",
+   "at": 1798168560,
+   "title": {
+    "en": "Zerotier data security incident",
+    "ko": "Zerotier 데이터 보안 사고 발생"
+   },
+   "page": "https://news.ycombinator.com/item?id=51045551"
+  },
+  {
+   "id": "hn:51045612",
+   "kind": "story",
+   "source": "hn",
+   "url": "https://nithinbekal.com/posts/ruby-4-1/",
+   "at": 1798168493,
+   "title": {
+    "en": "Ruby 4.1 released with production-ready ZJIT",
+    "ko": "Ruby 4.1, ZJIT 프로덕션 지원으로 출시"
+   },
+   "page": "https://news.ycombinator.com/item?id=51045612",
+   "also": [
+    {
+     "source": "geeknews",
+     "url": "https://news.hada.io/topic?id=39682"
+    },
+    {
+     "source": "hn",
+     "url": "https://news.ycombinator.com/item?id=51049178"
+    },
+    {
+     "source": "hn",
+     "url": "https://news.ycombinator.com/item?id=51049653"
+    },
+    {
+     "source": "geeknews",
+     "url": "https://news.hada.io/topic?id=39706"
+    }
+   ],
+   "hot": true
+  },
+  {
+   "id": "geeknews:https://news.hada.io/topic?id=39659",
+   "kind": "story",
+   "source": "geeknews",
+   "url": "https://news.hada.io/topic?id=39659",
+   "at": 1798162919,
+   "title": {
+    "en": "Langlands Lab: AI-era math PhD education experiment",
+    "ko": "랭글랜즈 랩, AI 시대 수학 박사 교육 실험"
+   }
+  },
+  {
+   "id": "geeknews:https://news.hada.io/topic?id=39657",
+   "kind": "story",
+   "source": "geeknews",
+   "url": "https://news.hada.io/topic?id=39657",
+   "at": 1798161817,
+   "title": {
+    "en": "Homefield: Benchmark coding agents using your own git history",
+    "ko": "Homefield: 내 git 히스토리로 코딩 에이전트 벤치마크"
+   }
+  },
+  {
+   "id": "geeknews:https://news.hada.io/topic?id=39651",
+   "kind": "story",
+   "source": "geeknews",
+   "url": "https://news.hada.io/topic?id=39651",
+   "at": 1798158602,
+   "title": {
+    "en": "Kyber: PostgreSQL extension adds Firebase-style real-time query subscriptions",
+    "ko": "Kyber: PostgreSQL 실시간 쿼리 구독 확장"
+   }
+  },
+  {
+   "id": "geeknews:https://news.hada.io/topic?id=39650",
+   "kind": "story",
+   "source": "geeknews",
+   "url": "https://news.hada.io/topic?id=39650",
+   "at": 1798157402,
+   "title": {
+    "en": "Mirage: 22MB vision model extracts text, objects, and spatial relationships",
+    "ko": "Mirage: 22MB 비전 모델, 텍스트와 객체 관계 추출"
+   }
+  },
+  {
+   "id": "geeknews:https://news.hada.io/topic?id=39649",
+   "kind": "story",
+   "source": "geeknews",
+   "url": "https://news.hada.io/topic?id=39649",
+   "at": 1798157149,
+   "title": {
+    "en": "Futhark 1.0 released: compiles non-uniform nested parallel code to GPU",
+    "ko": "Futhark 1.0 출시, GPU용 비균일 병렬 코드 컴파일"
+   }
+  },
+  {
+   "id": "geeknews:https://news.hada.io/topic?id=39648",
+   "kind": "story",
+   "source": "geeknews",
+   "url": "https://news.hada.io/topic?id=39648",
+   "at": 1798156968,
+   "title": {
+    "en": "Freefall: Open-source Skydive alternative for voice and screen control",
+    "ko": "Freefall: 음성·화면 조작 오픈소스 Skydive 대안 공개"
+   },
+   "also": [
+    {
+     "source": "geeknews",
+     "url": "https://news.hada.io/topic?id=39647"
+    }
+   ]
+  },
+  {
+   "id": "geeknews:https://news.hada.io/topic?id=39645",
+   "kind": "story",
+   "source": "geeknews",
+   "url": "https://news.hada.io/topic?id=39645",
+   "at": 1798155002,
+   "title": {
+    "en": "OpenAI adds Sound to ChatGPT and Codex for audio generation",
+    "ko": "OpenAI, ChatGPT와 Codex에 Sound 도입"
+   }
+  },
+  {
+   "id": "hn:51043687",
+   "kind": "story",
+   "source": "hn",
+   "url": "https://github.com/ombrine/ombrine",
+   "at": 1798153619,
+   "title": {
+    "en": "Ombrine: Web browser written from scratch in Go",
+    "ko": "Ombrine: Go로从头 작성한 웹 브라우저 공개"
+   },
+   "page": "https://news.ycombinator.com/item?id=51043687"
+  },
+  {
+   "id": "hn:51043148",
+   "kind": "story",
+   "source": "hn",
+   "url": "https://calif.io/research/airdrop",
+   "at": 1798152365,
+   "title": {
+    "en": "0-click AirDrop chain found via TLS bug",
+    "ko": "TLS 버그로 0클릭 AirDrop 공격 체인 발견"
+   },
+   "page": "https://news.ycombinator.com/item?id=51043148",
+   "also": [
+    {
+     "source": "geeknews",
+     "url": "https://news.hada.io/topic?id=39665"
+    }
+   ]
+  },
+  {
+   "id": "hn:51024401",
+   "kind": "story",
+   "source": "hn",
+   "url": "https://www.yagiz.co/validating-utf8-and-utf16-with-rogue-unit",
+   "at": 1798150425,
+   "title": {
+    "en": "rogue-unit: SIMD UTF-8/16 validation in Rust",
+    "ko": "rogue-unit, SIMD 기반 UTF-8/16 검증 Rust 크레이트"
+   },
+   "page": "https://news.ycombinator.com/item?id=51024401"
+  },
+  {
+   "id": "hn:51041924",
+   "kind": "story",
+   "source": "hn",
+   "url": "https://www.openwall.com/lists/oss-security/2026/12/24/12",
+   "at": 1798147612,
+   "title": {
+    "en": "Backdoor found in upstream anacron since Dec 2025",
+    "ko": "anacron에 2025년 12월부터 백도어 존재"
+   },
+   "page": "https://news.ycombinator.com/item?id=51041924",
+   "hot": true,
+   "also": [
+    {
+     "source": "geeknews",
+     "url": "https://news.hada.io/topic?id=39652"
+    },
+    {
+     "source": "hn",
+     "url": "https://news.ycombinator.com/item?id=51045657"
+    },
+    {
+     "source": "geeknews",
+     "url": "https://news.hada.io/topic?id=39692"
+    }
+   ]
+  },
+  {
+   "id": "hn:51042528",
+   "kind": "story",
+   "source": "hn",
+   "url": "https://arjunbajaj.com/roc-is-sans-io/",
+   "at": 1798144975,
+   "title": {
+    "en": "Roc v0.1 released: fast, friendly functional language with sans-io design",
+    "ko": "Roc v0.1 출시: 빠르고 친절한 함수형 언어"
+   },
+   "page": "https://news.ycombinator.com/item?id=51042528",
+   "also": [
+    {
+     "source": "geeknews",
+     "url": "https://news.hada.io/topic?id=39699"
+    }
+   ]
+  },
+  {
+   "id": "geeknews:https://news.hada.io/topic?id=39643",
+   "kind": "story",
+   "source": "geeknews",
+   "url": "https://news.hada.io/topic?id=39643",
+   "at": 1798144504,
+   "title": {
+    "en": "Firecracker vs gVisor: Choosing the right sandbox for AI agents",
+    "ko": "AI 에이전트 샌드박스, Firecracker와 gVisor 비교"
+   }
+  },
+  {
+   "id": "hn:51041036",
+   "kind": "story",
+   "source": "hn",
+   "url": "https://github.com/margelo/nitro-ui",
+   "at": 1798137333,
+   "title": {
+    "en": "NitroUI builds native iOS and Android apps with React and TypeScript",
+    "ko": "NitroUI, React로 네이티브 iOS·안드로이드 앱 구축"
+   },
+   "page": "https://news.ycombinator.com/item?id=51041036"
+  },
+  {
+   "id": "hn:51038772",
+   "kind": "story",
+   "source": "hn",
+   "url": "https://gist.github.com/abalashov/8d0dcc9f036381b235c0e229541b78c0",
+   "at": 1798136689,
+   "title": {
+    "en": "Primer on getting started with open-weight LLMs and agents",
+    "ko": "오픈 웨이트 LLM 및 에이전트 시작 가이드 공개"
+   },
+   "page": "https://news.ycombinator.com/item?id=51038772",
+   "also": [
+    {
+     "source": "geeknews",
+     "url": "https://news.hada.io/topic?id=39681"
+    }
+   ]
+  },
+  {
+   "id": "hn:51029005",
+   "kind": "story",
+   "source": "hn",
+   "url": "https://www.elarisbrowser.com/",
+   "at": 1798136565,
+   "title": {
+    "en": "Elaris: UX-focused browser powered by Ladybird engine",
+    "ko": "Ladybird 엔진 기반 UX 브라우저 Elaris 공개"
+   },
+   "page": "https://news.ycombinator.com/item?id=51029005"
+  },
+  {
+   "id": "hn:51027595",
+   "kind": "story",
+   "source": "hn",
+   "url": "https://www.semafor.com/article/12/23/2026/open-source-ai-backers-are-organizing-for-a-washington-fight",
+   "at": 1798136375,
+   "title": {
+    "en": "Open-source AI backers organize Washington coalition",
+    "ko": "오픈소스 AI 지지자들 워싱턴 연대 조직"
+   },
+   "page": "https://news.ycombinator.com/item?id=51027595",
+   "hot": true,
+   "also": [
+    {
+     "source": "geeknews",
+     "url": "https://news.hada.io/topic?id=39642"
+    }
+   ]
+  },
+  {
+   "id": "hn:51039292",
+   "kind": "story",
+   "source": "hn",
+   "url": "https://github.com/anthod0/fast-prompt-guard",
+   "at": 1798135547,
+   "title": {
+    "en": "1.15 MB TypeScript prompt injection detector runs in 0.15ms",
+    "ko": "1.15MB TypeScript 프롬프트 인젝션 탐지 모델 공개"
+   },
+   "page": "https://news.ycombinator.com/item?id=51039292"
+  },
+  {
+   "id": "hn:51039008",
+   "kind": "story",
+   "source": "hn",
+   "url": "https://www.jeffgeerling.com/blog/2026/thelio-astra-hackintosh-with-amd-gpu/",
+   "at": 1798127382,
+   "title": {
+    "en": "macOS 27 boots natively on 128-core Ampere Altra Max",
+    "ko": "128코어 Ampere Altra Max에서 macOS 27 구동"
+   },
+   "page": "https://news.ycombinator.com/item?id=51039008",
+   "hot": true
+  },
+  {
+   "id": "hn:51037898",
+   "kind": "story",
+   "source": "hn",
+   "url": "https://blog.rust-lang.org/2026/12/24/Rust-1.101.0/",
+   "at": 1798122497,
+   "title": {
+    "en": "Rust 1.101.0 adds configurable default compilation profiles in Cargo",
+    "ko": "Rust 1.101.0, Cargo 기본 컴파일 프로필 설정 추가"
+   },
+   "page": "https://news.ycombinator.com/item?id=51037898",
+   "also": [
+    {
+     "source": "geeknews",
+     "url": "https://news.hada.io/topic?id=39671"
+    }
+   ]
+  },
+  {
+   "id": "hn:51037432",
+   "kind": "story",
+   "source": "hn",
+   "url": "https://loyal.ai/puli1.5",
+   "at": 1798120337,
+   "title": {
+    "en": "Loyal Puli 1.5: 30B ternary model for local AI in 6.9 GB",
+    "ko": "로열 풀리 1.5: 6.9GB 로컬 AI 30B 3원 모델 공개"
+   },
+   "page": "https://news.ycombinator.com/item?id=51037432"
+  },
+  {
+   "id": "hn:51037202",
+   "kind": "story",
+   "source": "hn",
+   "url": "https://github.com/guilt/buse",
+   "at": 1798119833,
+   "title": {
+    "en": "BUSE: Cross-platform userspace block device framework",
+    "ko": "BUSE: 크로스 플랫폼 유저스페이스 블록 디바이스 프레임워크"
+   },
+   "page": "https://news.ycombinator.com/item?id=51037202"
+  },
+  {
+   "id": "geeknews:https://news.hada.io/topic?id=39633",
+   "kind": "story",
+   "source": "geeknews",
+   "url": "https://news.hada.io/topic?id=39633",
+   "at": 1798116448,
+   "title": {
+    "en": "SILLOG: Mac app logs work for AI context",
+    "ko": "실록, Mac 작업 기록을 AI에 연결"
+   }
+  },
+  {
+   "id": "hn:51036170",
+   "kind": "story",
+   "source": "hn",
+   "url": "https://vectorwire.ai/article/jensen-huang-says-nvidia-will-now-be-a-frontier-ai-model-company-9abdda",
+   "at": 1798112619,
+   "title": {
+    "en": "Jensen Huang says Nvidia will become a frontier AI model company",
+    "ko": "젠슨 황, 엔비디아 프런티어 AI 모델사로 전환 선언"
+   },
+   "page": "https://news.ycombinator.com/item?id=51036170",
+   "hot": true,
+   "also": [
+    {
+     "source": "geeknews",
+     "url": "https://news.hada.io/topic?id=39635"
+    }
+   ]
+  },
+  {
+   "id": "engine:agy:1.6.4",
+   "kind": "engine",
+   "source": "github",
+   "url": "https://github.com/google-antigravity/antigravity-cli/releases/tag/1.6.4",
+   "at": 1798086355,
+   "title": {
+    "en": "Antigravity 1.6.4: adds terminal title and headless session controls",
+    "ko": "Antigravity 1.6.4: 터미널 제목 및 헤드리스 세션 제어 추가"
+   },
+   "engine": "agy",
+   "release": "1.6.4"
+  },
+  {
+   "id": "engine:claude:2.1.358",
+   "kind": "engine",
+   "source": "github",
+   "url": "https://github.com/anthropics/claude-code/releases/tag/v2.1.358",
+   "at": 1798084462,
+   "title": {
+    "en": "Claude Code 2.1.358: released",
+    "ko": "Claude Code 2.1.358: 릴리스"
+   },
+   "engine": "claude",
+   "release": "2.1.358"
+  },
+  {
+   "id": "engine:codex:0.180.0",
+   "kind": "engine",
+   "source": "github",
+   "url": "https://github.com/openai/codex/releases/tag/rust-v0.180.0",
+   "at": 1797984339,
+   "title": {
+    "en": "Codex 0.180.0: released",
+    "ko": "Codex 0.180.0: 릴리스"
+   },
+   "engine": "codex",
+   "release": "0.180.0"
+  }
+ ],
+ "trending": {
+  "rising": [
+   {
+    "repo": "fursonek/smooth",
+    "url": "https://github.com/fursonek/smooth",
+    "description": "A bar, home panel, Start and window switcher for Windows 11, written in Rust",
+    "stars": 5450,
+    "created": 1798151352,
+    "gain": 4270,
+    "hours": 24,
+    "language": "Rust"
+   },
+   {
+    "repo": "anomalyco/blood",
+    "url": "https://github.com/anomalyco/blood",
+    "description": "A stupidly fast language for building anything.",
+    "stars": 13134,
+    "created": 1797038818,
+    "gain": 2176,
+    "hours": 24,
+    "language": "C"
+   },
+   {
+    "repo": "yetone/alma",
+    "url": "https://github.com/yetone/alma",
+    "description": "AI agent harness and the GUI client for herdr on macOS, Windows, Linux, iPhone and Android",
+    "stars": 6045,
+    "created": 1798114159,
+    "gain": 1610,
+    "hours": 24,
+    "language": "Go"
+   },
+   {
+    "repo": "anomalyco/bloodshot",
+    "url": "https://github.com/anomalyco/bloodshot",
+    "description": "A code-first film studio written in Blood",
+    "stars": 2227,
+    "created": 1798236817,
+    "gain": 1572,
+    "hours": 13,
+    "language": "C"
+   },
+   {
+    "repo": "wrong-nebula/sculta",
+    "url": "https://github.com/wrong-nebula/sculta",
+    "description": "A 1.2 MB pure-Rust 3D modeling engine for AI agents, an independent alternative to headless Blender: B-rep modeling, CLI, and MCP server",
+    "stars": 39273,
+    "created": 1796234947,
+    "gain": 1131,
+    "hours": 24,
+    "language": "Rust"
+   },
+   {
+    "repo": "arezoumarita2-spec/ai-image-video-generators-no-filter",
+    "url": "https://github.com/arezoumarita2-spec/ai-image-video-generators-no-filter",
+    "description": "Compare AI image and video generators by quality, consistency and cost per result. Explore the tools and read full reviews at https://aicompanionexplorer.com",
+    "stars": 1658,
+    "created": 1798102322,
+    "gain": 975,
+    "hours": 7
+   },
+   {
+    "repo": "context-dot-dev/blood-browser",
+    "url": "https://github.com/context-dot-dev/blood-browser",
+    "description": "A headless browser written from scratch in Blood: HTML, Markdown, screenshots, Playwright, Puppeteer, Selenium and MCP in one file",
+    "stars": 1567,
+    "created": 1798238193,
+    "gain": 884,
+    "hours": 10,
+    "language": "JavaScript"
+   },
+   {
+    "repo": "walidboulanouar/freefall",
+    "url": "https://github.com/walidboulanouar/freefall",
+    "description": "The #1 open-source alternative to OpenAI Skydive. Talk, it clicks. Voice + screen agent for macOS that works with any model.",
+    "stars": 44242,
+    "created": 1797293015,
+    "gain": 783,
+    "hours": 24,
+    "language": "Python"
+   }
+  ],
+  "weekly": [
+   {
+    "repo": "yetone/alma",
+    "url": "https://github.com/yetone/alma",
+    "description": "AI agent harness and the GUI client for herdr on macOS, Windows, Linux, iPhone and Android",
+    "stars": 6045,
+    "created": 1798114159,
+    "language": "Go"
+   },
+   {
+    "repo": "fursonek/smooth",
+    "url": "https://github.com/fursonek/smooth",
+    "description": "A bar, home panel, Start and window switcher for Windows 11, written in Rust",
+    "stars": 5450,
+    "created": 1798151352,
+    "language": "Rust"
+   },
+   {
+    "repo": "21ar/open-ui",
+    "url": "https://github.com/21ar/open-ui",
+    "description": "A curated collection of real-world UI interactions, motion patterns, and design guides for designers and developers.",
+    "stars": 4895,
+    "created": 1797833706,
+    "language": "Python"
+   },
+   {
+    "repo": "PycKamil/skyfall",
+    "url": "https://github.com/PycKamil/skyfall",
+    "description": "A local-first macOS computer-use agent powered by Gemma and Apple Core AI. It understands your screen and proposes actions without sending data to the cloud.",
+    "stars": 3039,
+    "created": 1797720306,
+    "language": "Swift"
+   },
+   {
+    "repo": "anomalyco/bloodshot",
+    "url": "https://github.com/anomalyco/bloodshot",
+    "description": "A code-first film studio written in Blood",
+    "stars": 2227,
+    "created": 1798236817,
+    "language": "C"
+   },
+   {
+    "repo": "Sudhendra/pretrain-index",
+    "url": "https://github.com/Sudhendra/pretrain-index",
+    "description": "Markdown-first pre-training knowledge base & lite-graph: 354 specs, 1,450 edges, 24 frontier lab fleets, 1,104 live-verified sources, REST/Scalar API & MCP",
+    "stars": 1817,
+    "created": 1797714854,
+    "language": "TypeScript"
+   },
+   {
+    "repo": "RitOnchain/opentick",
+    "url": "https://github.com/RitOnchain/opentick",
+    "description": "Open-source TradingView alternative in one native binary, written in Anthropic's Rattle. 130 KB UI, ~8 MB RAM, 0 dependencies. No signup, no API keys.",
+    "stars": 1704,
+    "created": 1797704580,
+    "language": "HTML"
+   },
+   {
+    "repo": "arezoumarita2-spec/ai-image-video-generators-no-filter",
+    "url": "https://github.com/arezoumarita2-spec/ai-image-video-generators-no-filter",
+    "description": "Compare AI image and video generators by quality, consistency and cost per result. Explore the tools and read full reviews at https://aicompanionexplorer.com",
+    "stars": 1658,
+    "created": 1798102322
+   }
+  ]
+ }
+}
