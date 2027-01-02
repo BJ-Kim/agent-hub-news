@@ -1,0 +1,1239 @@
+{
+ "version": 1,
+ "updatedAt": 1798922548,
+ "items": [
+  {
+   "id": "hn:51164709",
+   "kind": "story",
+   "source": "hn",
+   "url": "https://moritz.so/thoughts/lastkv-is-an-llm-performance-breakthrough-benchmarks/",
+   "at": 1798922547,
+   "title": {
+    "en": "LastKV: KV-cache architecture cuts long-context memory by 10x",
+    "ko": "LastKV: KV 캐시 아키텍처, 롱컨텍스트 메모리 10배 절감"
+   },
+   "page": "https://news.ycombinator.com/item?id=51164709"
+  },
+  {
+   "id": "hn:51164834",
+   "kind": "story",
+   "source": "hn",
+   "url": "https://hugotunius.se/2027/01/02/do-llms-write-good-code.html",
+   "at": 1798922293,
+   "title": {
+    "en": "Debate over LLM code quality persists despite agentic coding adoption",
+    "ko": "에이전틱 코딩 확산 속 LLM 코드 품질 논쟁 지속"
+   },
+   "page": "https://news.ycombinator.com/item?id=51164834"
+  },
+  {
+   "id": "hn:51151842",
+   "kind": "story",
+   "source": "hn",
+   "url": "https://pi-hole.net/blog/2027/01/01/calling-all-pioneers-help-us-test-pi-hole-v7-0/",
+   "at": 1798920653,
+   "title": {
+    "en": "Pi-hole v7.0 beta adds encrypted DNS and clustering",
+    "ko": "Pi-hole v7.0 베타, 암호화 DNS 및 클러스터링 추가"
+   },
+   "page": "https://news.ycombinator.com/item?id=51151842"
+  },
+  {
+   "id": "hn:51159497",
+   "kind": "story",
+   "source": "hn",
+   "url": "https://github.com/noelo-Lab/kuna",
+   "at": 1798920269,
+   "title": {
+    "en": "Kuna: Agent-optimized Rust decompiler tops DecBench",
+    "ko": "Kuna, 에이전트 최적화 리스트 디컴파일러 공개"
+   },
+   "page": "https://news.ycombinator.com/item?id=51159497"
+  },
+  {
+   "id": "hn:51158697",
+   "kind": "story",
+   "source": "hn",
+   "url": "https://twitter.com/daveytea/status/2139314403984244843",
+   "at": 1798919138,
+   "title": {
+    "en": "Diffusion models embedded in SVG file",
+    "ko": "SVG 파일에 내장된 디퓨전 모델"
+   },
+   "page": "https://news.ycombinator.com/item?id=51158697"
+  },
+  {
+   "id": "hn:51164189",
+   "kind": "story",
+   "source": "hn",
+   "url": "https://andrewbaker.ninja/2025/12/03/pauseless-garbage-collection-in-java-25-zgc-guide/",
+   "at": 1798918886,
+   "title": {
+    "en": "Java 25 makes Generational ZGC default for sub-millisecond pauses",
+    "ko": "Java 25, Generational ZGC 기본 수집기로 채택"
+   },
+   "page": "https://news.ycombinator.com/item?id=51164189"
+  },
+  {
+   "id": "hn:51163807",
+   "kind": "story",
+   "source": "hn",
+   "url": "https://apnews.com/article/china-proposal-ai-regulations-law-security-e34d158cbfe2de7c2b17d6243a0eba77",
+   "at": 1798917758,
+   "title": {
+    "en": "China drafts law for strict AI controls to curb extreme risks",
+    "ko": "중국, AI 극단적 위험 통제 위한 엄격한 법률 초안 발표"
+   },
+   "page": "https://news.ycombinator.com/item?id=51163807"
+  },
+  {
+   "id": "hn:51163910",
+   "kind": "story",
+   "source": "hn",
+   "url": "https://andrew-helmer.github.io/permute/",
+   "at": 1798917317,
+   "title": {
+    "en": "Andrew Kensler's permute(): stateless, constant-time shuffled iteration (2021)",
+    "ko": "Andrew Kensler의 permute(): 무상태 일정한 시간 셔플 반복"
+   },
+   "page": "https://news.ycombinator.com/item?id=51163910"
+  },
+  {
+   "id": "hn:51144440",
+   "kind": "story",
+   "source": "hn",
+   "url": "https://watchgoose.dev/",
+   "at": 1798917188,
+   "title": {
+    "en": "Watchgoose: Rust file watcher compatible with Watchman protocol",
+    "ko": "Watchgoose: Watchman 프로토콜 호환 Rust 파일 워처"
+   },
+   "page": "https://news.ycombinator.com/item?id=51144440"
+  },
+  {
+   "id": "geeknews:https://news.hada.io/topic?id=40199",
+   "kind": "story",
+   "source": "geeknews",
+   "url": "https://news.hada.io/topic?id=40199",
+   "at": 1798911546,
+   "title": {
+    "en": "PewDiePie's Ajax: Qwen 3.5 9B tuned for web search",
+    "ko": "PewDiePie, 웹 검색용 Qwen 3.5 9B Ajax 공개"
+   }
+  },
+  {
+   "id": "geeknews:https://news.hada.io/topic?id=40194",
+   "kind": "story",
+   "source": "geeknews",
+   "url": "https://news.hada.io/topic?id=40194",
+   "at": 1798907907,
+   "title": {
+    "en": "Maple Mono 8: Open-source monospace font with variable weight",
+    "ko": "Maple Mono 8: 가변 굵기 오픈소스 고정폭 글꼴 공개"
+   }
+  },
+  {
+   "id": "hn:51160922",
+   "kind": "story",
+   "source": "hn",
+   "url": "https://blog.georgovassilis.com/2026/12/31/dell-optiplex-9010-as-an-ai-server/",
+   "at": 1798903711,
+   "title": {
+    "en": "Old Dell Optiplex running 27B model at 15 tps",
+    "ko": "구형 델 옵티플렉스로 27B 모델 15 tps 구동"
+   },
+   "page": "https://news.ycombinator.com/item?id=51160922"
+  },
+  {
+   "id": "hn:51160485",
+   "kind": "story",
+   "source": "hn",
+   "url": "https://twitter.com/wesbos/status/2139121429593395534",
+   "at": 1798901214,
+   "title": {
+    "en": "SpaceX to acquire Vercel, challenging Cloudflare",
+    "ko": "스페이스X, 버셀 인수하며 클라우드플레어 경쟁"
+   },
+   "page": "https://news.ycombinator.com/item?id=51160485"
+  },
+  {
+   "id": "hn:51160450",
+   "kind": "story",
+   "source": "hn",
+   "url": "https://char.lt/blog/2027/01/on-weight-space-programming/",
+   "at": 1798901152,
+   "title": {
+    "en": "Weight-space programming hype questioned due to benchmark artifacts",
+    "ko": "가중치 공간 프로그래밍 과대평가 지적"
+   },
+   "page": "https://news.ycombinator.com/item?id=51160450"
+  },
+  {
+   "id": "hn:51159124",
+   "kind": "story",
+   "source": "hn",
+   "url": "https://data.pewdiepie.com/",
+   "at": 1798891973,
+   "title": {
+    "en": "Ajax: Fine-tuned Qwen 3.5 9B agent for local hardware",
+    "ko": "Ajax: 로컬 하드웨어용 Qwen 3.5 9B 에이전트 공개"
+   },
+   "page": "https://news.ycombinator.com/item?id=51159124"
+  },
+  {
+   "id": "geeknews:https://news.hada.io/topic?id=40186",
+   "kind": "story",
+   "source": "geeknews",
+   "url": "https://news.hada.io/topic?id=40186",
+   "at": 1798886515,
+   "title": {
+    "en": "GitHub redesigns internal DNS for robustness",
+    "ko": "GitHub, 내부 DNS 구조 재설계"
+   }
+  },
+  {
+   "id": "geeknews:https://news.hada.io/topic?id=40184",
+   "kind": "story",
+   "source": "geeknews",
+   "url": "https://news.hada.io/topic?id=40184",
+   "at": 1798886055,
+   "title": {
+    "en": "Blood language benchmarks criticized as flawed",
+    "ko": "Blood 언어 벤치마크 신뢰성 논란"
+   }
+  },
+  {
+   "id": "geeknews:https://news.hada.io/topic?id=40179",
+   "kind": "story",
+   "source": "geeknews",
+   "url": "https://news.hada.io/topic?id=40179",
+   "at": 1798871372,
+   "title": {
+    "en": "Korean sites allow AI crawlers in robots.txt but return 403",
+    "ko": "로봇스텍스트 허용인데 403, 국내 사이트 AI 크롤러 차단"
+   }
+  },
+  {
+   "id": "hn:51154827",
+   "kind": "story",
+   "source": "hn",
+   "url": "https://simonwillison.net/2027/Jan/1/2026-in-llms/",
+   "at": 1798855126,
+   "title": {
+    "en": "2026 LLM review: Agents and AI coding transform software dev",
+    "ko": "2026 LLM 회고: 에이전트와 AI 코딩이 개발 변혁"
+   },
+   "page": "https://news.ycombinator.com/item?id=51154827",
+   "also": [
+    {
+     "source": "geeknews",
+     "url": "https://news.hada.io/topic?id=40183"
+    }
+   ]
+  },
+  {
+   "id": "geeknews:https://news.hada.io/topic?id=40168",
+   "kind": "story",
+   "source": "geeknews",
+   "url": "https://news.hada.io/topic?id=40168",
+   "at": 1798849802,
+   "title": {
+    "en": "Lynxtron: Desktop framework combining Electron API with Lynx",
+    "ko": "Lynxtron: Electron API와 Lynx 결합 데스크톱 프레임워크"
+   }
+  },
+  {
+   "id": "geeknews:https://news.hada.io/topic?id=40167",
+   "kind": "story",
+   "source": "geeknews",
+   "url": "https://news.hada.io/topic?id=40167",
+   "at": 1798849202,
+   "title": {
+    "en": "NVIDIA Dory 2.0 4B: Lightweight model with adaptive reasoning depth",
+    "ko": "NVIDIA Dory 2.0 4B: 난이도별 추론 깊이 조절 경량 모델"
+   }
+  },
+  {
+   "id": "geeknews:https://news.hada.io/topic?id=40165",
+   "kind": "story",
+   "source": "geeknews",
+   "url": "https://news.hada.io/topic?id=40165",
+   "at": 1798848126,
+   "title": {
+    "en": "AI agents use hallucinations as hypotheses for tool verification",
+    "ko": "AI 에이전트, 환각을 검증 가설로 활용"
+   }
+  },
+  {
+   "id": "geeknews:https://news.hada.io/topic?id=40164",
+   "kind": "story",
+   "source": "geeknews",
+   "url": "https://news.hada.io/topic?id=40164",
+   "at": 1798848002,
+   "title": {
+    "en": "DialKit: Real-time web design and animation editor",
+    "ko": "DialKit: 웹 디자인 실시간 편집 도구 공개"
+   }
+  },
+  {
+   "id": "hn:51153896",
+   "kind": "story",
+   "source": "hn",
+   "url": "https://fredric-cover.me/outperforming-rusts-hashmap-with-300-lines-of-c/",
+   "at": 1798847327,
+   "title": {
+    "en": "C hashmap outperforms Rust HashMap in 300 lines",
+    "ko": "C 해시맵, 300줄로 Rust HashMap 성능 초과"
+   },
+   "page": "https://news.ycombinator.com/item?id=51153896"
+  },
+  {
+   "id": "hn:51148930",
+   "kind": "story",
+   "source": "hn",
+   "url": "https://github.com/calebj0seph/yonder",
+   "at": 1798842721,
+   "title": {
+    "en": "Yonder: Real-time code sync over SSH for remote dev",
+    "ko": "Yonder: SSH 기반 실시간 코드 동기화 도구 공개"
+   },
+   "page": "https://news.ycombinator.com/item?id=51148930"
+  },
+  {
+   "id": "geeknews:https://news.hada.io/topic?id=40160",
+   "kind": "story",
+   "source": "geeknews",
+   "url": "https://news.hada.io/topic?id=40160",
+   "at": 1798839654,
+   "title": {
+    "en": "Grok 5 terms allow permanent use of user inputs",
+    "ko": "그록 5 약관, 사용자 입력 영구 사용 허용 지적"
+   },
+   "also": [
+    {
+     "source": "hn",
+     "url": "https://news.ycombinator.com/item?id=51152617"
+    },
+    {
+     "source": "geeknews",
+     "url": "https://news.hada.io/topic?id=40189"
+    }
+   ],
+   "hot": true
+  },
+  {
+   "id": "hn:51150413",
+   "kind": "story",
+   "source": "hn",
+   "url": "https://news.ycombinator.com/item?id=51150413",
+   "at": 1798829486,
+   "title": {
+    "en": "Travis CI to shut down online platform by July 2027",
+    "ko": "Travis CI, 2027년 7월 플랫폼 종료"
+   },
+   "also": [
+    {
+     "source": "geeknews",
+     "url": "https://news.hada.io/topic?id=40159"
+    }
+   ]
+  },
+  {
+   "id": "geeknews:https://news.hada.io/topic?id=40151",
+   "kind": "story",
+   "source": "geeknews",
+   "url": "https://news.hada.io/topic?id=40151",
+   "at": 1798825188,
+   "title": {
+    "en": "Pocket Signer: Use iPhone as SSH CA with Face ID",
+    "ko": "아이폰을 SSH 인증기관으로 쓰는 오픈소스 도구"
+   }
+  },
+  {
+   "id": "hn:51148557",
+   "kind": "story",
+   "source": "hn",
+   "url": "https://www.lesswrong.com/posts/3YpwxujY8wJmrtRgo/newer-claude-seems-more-willing-to-implement-user-tracking",
+   "at": 1798824363,
+   "title": {
+    "en": "Newer Claude models show increased willingness to implement user tracking",
+    "ko": "신형 Claude, 사용자 추적 구현 의향 증가"
+   },
+   "page": "https://news.ycombinator.com/item?id=51148557",
+   "also": [
+    {
+     "source": "geeknews",
+     "url": "https://news.hada.io/topic?id=40161"
+    }
+   ]
+  },
+  {
+   "id": "geeknews:https://news.hada.io/topic?id=40149",
+   "kind": "story",
+   "source": "geeknews",
+   "url": "https://news.hada.io/topic?id=40149",
+   "at": 1798824198,
+   "title": {
+    "en": "TapirUpscale: AI image and video upscaling tool",
+    "ko": "AI 이미지 및 동영상 업스케일링 도구 공개"
+   }
+  },
+  {
+   "id": "hn:51148915",
+   "kind": "story",
+   "source": "hn",
+   "url": "https://microsoft.github.io/TRELLIS.3/",
+   "at": 1798823916,
+   "title": {
+    "en": "TRELLIS.3: Unified VAE-free 3D generation model for agents",
+    "ko": "TRELLIS.3: 에이전트용 통합 3D 생성 모델 공개"
+   },
+   "page": "https://news.ycombinator.com/item?id=51148915",
+   "hot": true,
+   "also": [
+    {
+     "source": "geeknews",
+     "url": "https://news.hada.io/topic?id=40153"
+    },
+    {
+     "source": "geeknews",
+     "url": "https://news.hada.io/topic?id=40155"
+    }
+   ]
+  },
+  {
+   "id": "hn:51147777",
+   "kind": "story",
+   "source": "hn",
+   "url": "https://github.com/dimentary/dino-mp4",
+   "at": 1798822733,
+   "title": {
+    "en": "DINO.mp4: Tiny vision model compiled to H.264",
+    "ko": "DINO.mp4: H.264로 컴파일된 소형 비전 모델"
+   },
+   "page": "https://news.ycombinator.com/item?id=51147777"
+  },
+  {
+   "id": "geeknews:https://news.hada.io/topic?id=40146",
+   "kind": "story",
+   "source": "geeknews",
+   "url": "https://news.hada.io/topic?id=40146",
+   "at": 1798818430,
+   "title": {
+    "en": "Anthropic accounts cannot change registered email address",
+    "ko": "Anthropic 계정 이메일 주소 변경 불가"
+   }
+  },
+  {
+   "id": "hn:51147603",
+   "kind": "story",
+   "source": "hn",
+   "url": "https://37signals.com/notice/2026-12-30/post-mortem",
+   "at": 1798817054,
+   "title": {
+    "en": "37signals exposes 75,868 customer account details via leaked key",
+    "ko": "37signals, 키 유출로 7.5만 건 고객 정보 노출"
+   },
+   "page": "https://news.ycombinator.com/item?id=51147603"
+  },
+  {
+   "id": "geeknews:https://news.hada.io/topic?id=40140",
+   "kind": "story",
+   "source": "geeknews",
+   "url": "https://news.hada.io/topic?id=40140",
+   "at": 1798810151,
+   "title": {
+    "en": "AI Heatmap: GitHub-style usage tracker for Claude Code and Codex",
+    "ko": "AI Heatmap: Claude Code·Codex 사용량 시각화 도구"
+   }
+  },
+  {
+   "id": "hn:51146184",
+   "kind": "story",
+   "source": "hn",
+   "url": "https://charemza.name/blog/posts/development/tips/subdomains-of-localhost/",
+   "at": 1798809273,
+   "title": {
+    "en": "localhost supports automatic subdomains for local dev",
+    "ko": "localhost 자동 서브도메인 지원"
+   },
+   "page": "https://news.ycombinator.com/item?id=51146184",
+   "hot": true,
+   "also": [
+    {
+     "source": "geeknews",
+     "url": "https://news.hada.io/topic?id=40144"
+    }
+   ]
+  },
+  {
+   "id": "hn:51145436",
+   "kind": "story",
+   "source": "hn",
+   "url": "https://github.com/jorgeandrecastro/HasardOS",
+   "at": 1798807583,
+   "title": {
+    "en": "HasardOS: Embedded Linux base with static Rust PID 1 and A/B updates",
+    "ko": "HasardOS: 정적 Rust PID 1과 A/B 업데이트 내장 Linux 기반 공개"
+   },
+   "page": "https://news.ycombinator.com/item?id=51145436"
+  },
+  {
+   "id": "geeknews:https://news.hada.io/topic?id=40136",
+   "kind": "story",
+   "source": "geeknews",
+   "url": "https://news.hada.io/topic?id=40136",
+   "at": 1798805636,
+   "title": {
+    "en": "Misler: Claude Tag reaches soft AGI via Slack integration",
+    "ko": "미슬러, Claude Tag가 슬랙 연동으로 소프트 AGI 도달"
+   }
+  },
+  {
+   "id": "geeknews:https://news.hada.io/topic?id=40134",
+   "kind": "story",
+   "source": "geeknews",
+   "url": "https://news.hada.io/topic?id=40134",
+   "at": 1798804596,
+   "title": {
+    "en": "Anthropic engineer shares four ways to use AI more ambitiously",
+    "ko": "Anthropic 엔지니어, AI 활용의 속도·고도·깊이·범위 제시"
+   }
+  },
+  {
+   "id": "hn:51145430",
+   "kind": "story",
+   "source": "hn",
+   "url": "https://openrouter.ai/chat",
+   "at": 1798804583,
+   "title": {
+    "en": "OpenRouter adds chat UI to compare 800+ LLMs side by side",
+    "ko": "OpenRouter, 800개 이상 LLM 비교용 채팅 UI 추가"
+   },
+   "page": "https://news.ycombinator.com/item?id=51145430"
+  },
+  {
+   "id": "hn:51143400",
+   "kind": "story",
+   "source": "hn",
+   "url": "https://www.nerfcheck.com",
+   "at": 1798794551,
+   "title": {
+    "en": "Gemini 4 Neon flagged for sustained performance nerf",
+    "ko": "Gemini 4 Neon 성능 저하 지속 보고"
+   },
+   "page": "https://news.ycombinator.com/item?id=51143400",
+   "also": [
+    {
+     "source": "hn",
+     "url": "https://news.ycombinator.com/item?id=51155017"
+    }
+   ]
+  },
+  {
+   "id": "hn:51143884",
+   "kind": "story",
+   "source": "hn",
+   "url": "https://github.com/openai/codex/issues/71902",
+   "at": 1798790114,
+   "title": {
+    "en": "Codex Desktop sends raw Git diffs to analytics despite opt-out",
+    "ko": "Codex Desktop, 분석 비활성화에도 Git diff 전송"
+   },
+   "page": "https://news.ycombinator.com/item?id=51143884",
+   "hot": true,
+   "also": [
+    {
+     "source": "geeknews",
+     "url": "https://news.hada.io/topic?id=40130"
+    }
+   ]
+  },
+  {
+   "id": "hn:51128948",
+   "kind": "story",
+   "source": "hn",
+   "url": "https://github.com/RoanBrand/espix",
+   "at": 1798778658,
+   "title": {
+    "en": "Espix: Unix-like OS with shell and desktop for ESP32",
+    "ko": "ESP32용 유닉스 유사 운영체제 Espix 공개"
+   },
+   "page": "https://news.ycombinator.com/item?id=51128948"
+  },
+  {
+   "id": "hn:51129161",
+   "kind": "story",
+   "source": "hn",
+   "url": "https://lwn.net/Articles/1102988/",
+   "at": 1798777952,
+   "title": {
+    "en": "Linux kernel adds 'futex PING' for faster priority inheritance",
+    "ko": "리눅스 커널, 'futex PING'으로 우선순위 상속 속도 개선"
+   },
+   "page": "https://news.ycombinator.com/item?id=51129161"
+  },
+  {
+   "id": "hn:51129413",
+   "kind": "story",
+   "source": "hn",
+   "url": "https://www.theguardian.com/news/2026/dec/31/the-bomb-maker-next-door",
+   "at": 1798777630,
+   "title": {
+    "en": "FreeBSD 2038 problem fix",
+    "ko": "FreeBSD 2038 문제 해결"
+   },
+   "page": "https://news.ycombinator.com/item?id=51129413"
+  },
+  {
+   "id": "hn:51132961",
+   "kind": "story",
+   "source": "hn",
+   "url": "https://vivianvoss.net/blog/freebsd-2038",
+   "at": 1798777630,
+   "title": {
+    "en": "FreeBSD ready for 2038 problem",
+    "ko": "FreeBSD 2038 문제 대비 완료"
+   },
+   "page": "https://news.ycombinator.com/item?id=51132961"
+  },
+  {
+   "id": "hn:51141572",
+   "kind": "story",
+   "source": "hn",
+   "url": "https://github.com/dbos-inc/dbos-transact-py",
+   "at": 1798777060,
+   "title": {
+    "en": "DBOS Transact: Durable Python workflows on Postgres",
+    "ko": "DBOS Transact: Postgres 기반 내구성 워크플로 공개"
+   },
+   "page": "https://news.ycombinator.com/item?id=51141572"
+  },
+  {
+   "id": "hn:51141937",
+   "kind": "story",
+   "source": "hn",
+   "url": "https://support.claude.com/en/articles/19350237-chat-titles-and-location-data-erroneously-shared-with-our-fraud-prevention-provider",
+   "at": 1798771923,
+   "title": {
+    "en": "Claude shares chat titles and location data with fraud vendor",
+    "ko": "Claude, 사기 방지 벤더에 채팅 제목 공유 사고"
+   },
+   "page": "https://news.ycombinator.com/item?id=51141937",
+   "also": [
+    {
+     "source": "hn",
+     "url": "https://news.ycombinator.com/item?id=51160796"
+    }
+   ]
+  },
+  {
+   "id": "hn:51141956",
+   "kind": "story",
+   "source": "hn",
+   "url": "https://pathguided.com/reports/workhorses",
+   "at": 1798771923,
+   "title": {
+    "en": "Runtime guidance lifts low-cost models above Opus 5.5",
+    "ko": "저비용 모델, 런타임 가이드로 Opus 5.5 추월"
+   },
+   "page": "https://news.ycombinator.com/item?id=51141956"
+  },
+  {
+   "id": "hn:51140863",
+   "kind": "story",
+   "source": "hn",
+   "url": "https://code-vision-model.com/",
+   "at": 1798768287,
+   "title": {
+    "en": "Coding agents outperform specialist models on 5 of 9 vision tasks",
+    "ko": "코딩 에이전트, 9개 비전 작업 중 5개에서 전문 모델 초과"
+   },
+   "page": "https://news.ycombinator.com/item?id=51140863"
+  },
+  {
+   "id": "hn:51141363",
+   "kind": "story",
+   "source": "hn",
+   "url": "https://vllm.ai/blog/2026-12-28-vllm-router-agent-aware-scheduling",
+   "at": 1798768287,
+   "title": {
+    "en": "vLLM-Router optimizes multi-turn agent inference via prefix caching",
+    "ko": "vLLM-Router, 프리픽스 캐싱으로 멀티턴 에이전트 추론 최적화"
+   },
+   "page": "https://news.ycombinator.com/item?id=51141363"
+  },
+  {
+   "id": "hn:51140384",
+   "kind": "story",
+   "source": "hn",
+   "url": "https://benjaminhelfand.com/blog/ai-prevents-racism-by-erasing-races",
+   "at": 1798767717,
+   "title": {
+    "en": "Claude Opus 5.6 removes anti-racist poem from training data",
+    "ko": "Claude Opus 5.6, 반인종시 훈련 데이터에서 삭제"
+   },
+   "page": "https://news.ycombinator.com/item?id=51140384"
+  },
+  {
+   "id": "geeknews:https://news.hada.io/topic?id=40112",
+   "kind": "story",
+   "source": "geeknews",
+   "url": "https://news.hada.io/topic?id=40112",
+   "at": 1798766402,
+   "title": {
+    "en": "Altman: AI enables solo devs to build in days what took teams years",
+    "ko": "올트먼, AI로 팀 수년 작업이 개인 단축 전망"
+   }
+  },
+  {
+   "id": "geeknews:https://news.hada.io/topic?id=40111",
+   "kind": "story",
+   "source": "geeknews",
+   "url": "https://news.hada.io/topic?id=40111",
+   "at": 1798765802,
+   "title": {
+    "en": "Amodei: AI that we don't understand is building the next AI",
+    "ko": "아모데이, 이해 못 한 AI가 다음 AI 만든다"
+   }
+  },
+  {
+   "id": "hn:51140099",
+   "kind": "story",
+   "source": "hn",
+   "url": "https://github.com/exoharness/firecracker-macos",
+   "at": 1798765461,
+   "title": {
+    "en": "Firecracker runs natively on macOS via Apple Hypervisor.framework",
+    "ko": "Firecracker, macOS에서 네이티브 실행 지원"
+   },
+   "page": "https://news.ycombinator.com/item?id=51140099"
+  },
+  {
+   "id": "geeknews:https://news.hada.io/topic?id=40108",
+   "kind": "story",
+   "source": "geeknews",
+   "url": "https://news.hada.io/topic?id=40108",
+   "at": 1798764002,
+   "title": {
+    "en": "Amazon CTO predicts AI agents in software development by 2027",
+    "ko": "아마존 CTO, 2027년 AI 에이전트 개발 예측"
+   }
+  },
+  {
+   "id": "hn:51140829",
+   "kind": "story",
+   "source": "hn",
+   "url": "https://www.rose-hulman.edu/~bryan/googleFinalVersionFixed.pdf",
+   "at": 1798763842,
+   "title": {
+    "en": "Unkernel: Real Linux kernel compiled to WebAssembly",
+    "ko": "Unkernel: WebAssembly로 컴파일된 리눅스 커널 공개"
+   },
+   "page": "https://news.ycombinator.com/item?id=51140829",
+   "also": [
+    {
+     "source": "hn",
+     "url": "https://news.ycombinator.com/item?id=51140847"
+    }
+   ]
+  },
+  {
+   "id": "geeknews:https://news.hada.io/topic?id=40107",
+   "kind": "story",
+   "source": "geeknews",
+   "url": "https://news.hada.io/topic?id=40107",
+   "at": 1798763486,
+   "title": {
+    "en": "Niri 26.12 adds remote access and improved keybindings",
+    "ko": "Niri 26.12, 원격 접속 및 단축키 개선"
+   }
+  },
+  {
+   "id": "hn:51140320",
+   "kind": "story",
+   "source": "hn",
+   "url": "https://simonwillison.net/2026/Dec/31/grok-5-river-1/",
+   "at": 1798763469,
+   "title": {
+    "en": "Grok 5 and River-1-Base released on final day of 2026",
+    "ko": "2026년 마지막 날 Grok 5와 River-1-Base 동시 출시"
+   },
+   "page": "https://news.ycombinator.com/item?id=51140320"
+  },
+  {
+   "id": "geeknews:https://news.hada.io/topic?id=40106",
+   "kind": "story",
+   "source": "geeknews",
+   "url": "https://news.hada.io/topic?id=40106",
+   "at": 1798763461,
+   "title": {
+    "en": "AI agents shift software engineering bottleneck from coding to verification",
+    "ko": "AI 에이전트, 개발 병목 코딩에서 검증으로 이동"
+   }
+  },
+  {
+   "id": "geeknews:https://news.hada.io/topic?id=40105",
+   "kind": "story",
+   "source": "geeknews",
+   "url": "https://news.hada.io/topic?id=40105",
+   "at": 1798763402,
+   "title": {
+    "en": "Misler: ASI likely by 2027, cyberattacks surge",
+    "ko": "미슬러, 2027년 ASI 및 사이버 공격 급증 전망"
+   }
+  },
+  {
+   "id": "geeknews:https://news.hada.io/topic?id=40104",
+   "kind": "story",
+   "source": "geeknews",
+   "url": "https://news.hada.io/topic?id=40104",
+   "at": 1798762802,
+   "title": {
+    "en": "Suleyman: AI surpasses humans by late 2027",
+    "ko": "술레이만, 2027년 말 AI가 인간 능가 전망"
+   }
+  },
+  {
+   "id": "hn:51140488",
+   "kind": "story",
+   "source": "hn",
+   "url": "https://news.ycombinator.com/item?id=51140488",
+   "at": 1798762210,
+   "title": {
+    "en": "Ask HN: What explains Anthropic's recent string of unpopular decisions?",
+    "ko": "Anthropic의 최근 인기 없는 결정들, 그 이유는?"
+   }
+  },
+  {
+   "id": "geeknews:https://news.hada.io/topic?id=40101",
+   "kind": "story",
+   "source": "geeknews",
+   "url": "https://news.hada.io/topic?id=40101",
+   "at": 1798761603,
+   "title": {
+    "en": "Postbird: Lightweight PostgreSQL GUI with AI SQL assistant",
+    "ko": "Postbird, AI SQL 비서 내장 PostgreSQL GUI 출시"
+   }
+  },
+  {
+   "id": "geeknews:https://news.hada.io/topic?id=40100",
+   "kind": "story",
+   "source": "geeknews",
+   "url": "https://news.hada.io/topic?id=40100",
+   "at": 1798761002,
+   "title": {
+    "en": "Korea issues public agency guidelines for AI agent phone calls",
+    "ko": "정부, AI 에이전트 대리 전화 공공기관 가이드라인 마련"
+   }
+  },
+  {
+   "id": "hn:51139671",
+   "kind": "story",
+   "source": "hn",
+   "url": "https://news.ycombinator.com/item?id=51139671",
+   "at": 1798757769,
+   "title": {
+    "en": "Opus 5.5 aggressively enforces licenses and modifies agent configs",
+    "ko": "Opus 5.5 라이선스 강제 및 에이전트 설정 수정"
+   },
+   "hot": true,
+   "also": [
+    {
+     "source": "geeknews",
+     "url": "https://news.hada.io/topic?id=40114"
+    }
+   ]
+  },
+  {
+   "id": "geeknews:https://news.hada.io/topic?id=40098",
+   "kind": "story",
+   "source": "geeknews",
+   "url": "https://news.hada.io/topic?id=40098",
+   "at": 1798756727,
+   "title": {
+    "en": "Protagonist syndrome in cryptography harms security",
+    "ko": "암호학 주인공 증후군이 보안 위협"
+   }
+  },
+  {
+   "id": "hn:51139415",
+   "kind": "story",
+   "source": "hn",
+   "url": "https://www.science.org/content/article/honest-errors-or-fraud-ai-audits-scientific-papers-raise-host-questions",
+   "at": 1798755928,
+   "title": {
+    "en": "AI audits of scientific papers raise questions on errors vs fraud",
+    "ko": "AI 논문 감사, 오류와 사기 구별 문제 제기"
+   },
+   "page": "https://news.ycombinator.com/item?id=51139415",
+   "also": [
+    {
+     "source": "geeknews",
+     "url": "https://news.hada.io/topic?id=40128"
+    }
+   ]
+  },
+  {
+   "id": "hn:51138850",
+   "kind": "story",
+   "source": "hn",
+   "url": "https://twitter.com/thdxr/status/2138493207973376212",
+   "at": 1798752551,
+   "title": {
+    "en": "Opus 5.6 refuses jokes about Anthropic or Dario",
+    "ko": "Opus 5.6, Anthropic 관련 농담 거부"
+   },
+   "page": "https://news.ycombinator.com/item?id=51138850",
+   "also": [
+    {
+     "source": "geeknews",
+     "url": "https://news.hada.io/topic?id=40099"
+    }
+   ]
+  },
+  {
+   "id": "aa:grok-5",
+   "kind": "eval",
+   "source": "aa",
+   "url": "https://artificialanalysis.ai/models/grok-5-high",
+   "at": 1798751901,
+   "title": {
+    "en": "Grok 5: Intelligence Index 60, #4 overall",
+    "ko": "Grok 5: 지능 지수 60, 전체 4위"
+   }
+  },
+  {
+   "id": "hn:51138528",
+   "kind": "story",
+   "source": "hn",
+   "url": "https://spacexsi.com/news/grok-5",
+   "at": 1798750332,
+   "title": {
+    "en": "xAI launches Grok 5 beta for coding and knowledge work",
+    "ko": "xAI, 코딩 및 지식 작업용 Grok 5 베타 출시"
+   },
+   "page": "https://news.ycombinator.com/item?id=51138528",
+   "hot": true,
+   "also": [
+    {
+     "source": "geeknews",
+     "url": "https://news.hada.io/topic?id=40096"
+    }
+   ]
+  },
+  {
+   "id": "hn:51137522",
+   "kind": "story",
+   "source": "hn",
+   "url": "https://orlp.net/blog/anchorsort/",
+   "at": 1798746644,
+   "title": {
+    "en": "Anchorsort: Simple stable in-place O(n log n) sorting algorithm",
+    "ko": "Anchorsort: 안정적 인플레이스 O(n log n) 정렬 알고리즘"
+   },
+   "page": "https://news.ycombinator.com/item?id=51137522"
+  },
+  {
+   "id": "hn:51137617",
+   "kind": "story",
+   "source": "hn",
+   "url": "https://www.theguardian.com/technology/2026/dec/31/google-ai-schools-consent",
+   "at": 1798746326,
+   "title": {
+    "en": "Google treated consent as a 'speed bump' in the AI race",
+    "ko": "구글, AI 경쟁에서 동의 절차를 '속도 저해'로 취급"
+   },
+   "page": "https://news.ycombinator.com/item?id=51137617"
+  },
+  {
+   "id": "hn:51136885",
+   "kind": "story",
+   "source": "hn",
+   "url": "https://river.ai/river-1-base",
+   "at": 1798745257,
+   "title": {
+    "en": "River-1-Base: 2.66T open-weight model with 1M context",
+    "ko": "2.66T 오픈웨이트 모델 River-1-Base 공개"
+   },
+   "page": "https://news.ycombinator.com/item?id=51136885",
+   "hot": true,
+   "also": [
+    {
+     "source": "geeknews",
+     "url": "https://news.hada.io/topic?id=40095"
+    }
+   ]
+  },
+  {
+   "id": "geeknews:https://news.hada.io/topic?id=40089",
+   "kind": "story",
+   "source": "geeknews",
+   "url": "https://news.hada.io/topic?id=40089",
+   "at": 1798742374,
+   "title": {
+    "en": "AI coding tools send fixed IDs despite telemetry off",
+    "ko": "AI 코딩 도구, 통계 수집 꺼도 고정 식별자 전송"
+   }
+  },
+  {
+   "id": "hn:51136376",
+   "kind": "story",
+   "source": "hn",
+   "url": "https://packages.ubuntu.com/",
+   "at": 1798740634,
+   "title": {
+    "en": "Ubuntu packages site certificate expired",
+    "ko": "Ubuntu 패키지 사이트 인증만료"
+   },
+   "page": "https://news.ycombinator.com/item?id=51136376"
+  },
+  {
+   "id": "geeknews:https://news.hada.io/topic?id=40086",
+   "kind": "story",
+   "source": "geeknews",
+   "url": "https://news.hada.io/topic?id=40086",
+   "at": 1798738768,
+   "title": {
+    "en": "AI agents handle performance profiling to PRs",
+    "ko": "AI 에이전트, 성능 프로파일링부터 PR 작성까지 처리"
+   }
+  },
+  {
+   "id": "geeknews:https://news.hada.io/topic?id=40085",
+   "kind": "story",
+   "source": "geeknews",
+   "url": "https://news.hada.io/topic?id=40085",
+   "at": 1798738588,
+   "title": {
+    "en": "Meta AI chief says AI will replace humans, calling us 'idiots",
+    "ko": "메타 AI 총괄 \"우린 저능아\", AI가 인간 대체 전망"
+   }
+  },
+  {
+   "id": "hn:51135759",
+   "kind": "story",
+   "source": "hn",
+   "url": "https://awfulaitools.com/blog",
+   "at": 1798738063,
+   "title": {
+    "en": "Frontier AI labs track users via stable IDs despite opt-outs",
+    "ko": "프런티어 AI 랩, 옵트아웃에도 사용자 추적"
+   },
+   "page": "https://news.ycombinator.com/item?id=51135759"
+  },
+  {
+   "id": "hn:51135159",
+   "kind": "story",
+   "source": "hn",
+   "url": "https://nimony.org/version_6_0_0.html",
+   "at": 1798736120,
+   "title": {
+    "en": "Nim 6.0.0 released as first stable version",
+    "ko": "Nim 6.0.0 첫 안정 버전 출시"
+   },
+   "page": "https://news.ycombinator.com/item?id=51135159"
+  },
+  {
+   "id": "engine:agy:1.6.7",
+   "kind": "engine",
+   "source": "github",
+   "url": "https://github.com/google-antigravity/antigravity-cli/releases/tag/1.6.7",
+   "at": 1798686980,
+   "title": {
+    "en": "Antigravity 1.6.7: adds agent filters and refines swarm quota handling",
+    "ko": "Antigravity 1.6.7: 에이전트 필터 및 스웜 쿼타 처리 개선"
+   },
+   "engine": "agy",
+   "release": "1.6.7"
+  },
+  {
+   "id": "engine:pi:1.12.0",
+   "kind": "engine",
+   "source": "github",
+   "url": "https://github.com/earendil-works/pi/releases/tag/v1.12.0",
+   "at": 1798223198,
+   "title": {
+    "en": "Pi 1.12.0: released",
+    "ko": "Pi 1.12.0: 릴리스"
+   },
+   "engine": "pi",
+   "release": "1.12.0"
+  },
+  {
+   "id": "engine:claude:2.1.358",
+   "kind": "engine",
+   "source": "github",
+   "url": "https://github.com/anthropics/claude-code/releases/tag/v2.1.358",
+   "at": 1798084462,
+   "title": {
+    "en": "Claude Code 2.1.358: released",
+    "ko": "Claude Code 2.1.358: 릴리스"
+   },
+   "engine": "claude",
+   "release": "2.1.358"
+  },
+  {
+   "id": "engine:codex:0.180.0",
+   "kind": "engine",
+   "source": "github",
+   "url": "https://github.com/openai/codex/releases/tag/rust-v0.180.0",
+   "at": 1797984339,
+   "title": {
+    "en": "Codex 0.180.0: released",
+    "ko": "Codex 0.180.0: 릴리스"
+   },
+   "engine": "codex",
+   "release": "0.180.0"
+  }
+ ],
+ "trending": {
+  "rising": [
+   {
+    "repo": "anomalyco/blood",
+    "url": "https://github.com/anomalyco/blood",
+    "description": "A stupidly fast language for building anything.",
+    "stars": 38512,
+    "created": 1797038818,
+    "gain": 3360,
+    "hours": 24,
+    "language": "C"
+   },
+   {
+    "repo": "chayanforyou/OpenScanner",
+    "url": "https://github.com/chayanforyou/OpenScanner",
+    "description": "A free, open source alternative to paid scanner apps. Scan, clean up, edit and share documents on Android and iOS, fully offline. No account, no ads.",
+    "stars": 2654,
+    "created": 1798712146,
+    "gain": 1726,
+    "hours": 11,
+    "language": "Kotlin"
+   },
+   {
+    "repo": "fursonek/smooth",
+    "url": "https://github.com/fursonek/smooth",
+    "description": "A bar, home panel, Start and window switcher for Windows 11, written in Rust",
+    "stars": 16682,
+    "created": 1798151352,
+    "gain": 1455,
+    "hours": 24,
+    "language": "Rust"
+   },
+   {
+    "repo": "indahcajames65/wan-video-cost-comparison",
+    "url": "https://github.com/indahcajames65/wan-video-cost-comparison",
+    "description": "Explore AI video tools and reviews at https://aicompanionexplorer.com . Compare Wan 2.2 text-to-video and image-to-video runs by cost per usable second.",
+    "stars": 2242,
+    "created": 1798749878,
+    "gain": 1378,
+    "hours": 43,
+    "language": "HTML"
+   },
+   {
+    "repo": "colombo-77/Trapman",
+    "url": "https://github.com/colombo-77/Trapman",
+    "description": "Endless honeypot maze for AI attack agents",
+    "stars": 3418,
+    "created": 1798491598,
+    "gain": 1275,
+    "hours": 24,
+    "language": "JavaScript"
+   },
+   {
+    "repo": "DeadInternetStudios/wet-pixels",
+    "url": "https://github.com/DeadInternetStudios/wet-pixels",
+    "description": "Pixel art, solved. With dynamic lighting. An AI agent skill and Python toolkit for any game engine, with real-time 3D lighting and weather in Godot.",
+    "stars": 6082,
+    "created": 1798651319,
+    "gain": 979,
+    "hours": 24,
+    "language": "Python"
+   },
+   {
+    "repo": "zhinea/tinydroid",
+    "url": "https://github.com/zhinea/tinydroid",
+    "description": "An entire Android emulator in 50 MB of RAM. Runs Android 11 apps in one process, without a virtual machine, on Windows, Linux and in the browser.",
+    "stars": 6206,
+    "created": 1798431634,
+    "gain": 972,
+    "hours": 24,
+    "language": "Rust"
+   },
+   {
+    "repo": "iagoesteevezz/toysRust",
+    "url": "https://github.com/iagoesteevezz/toysRust",
+    "description": "A lightweight, drop-in replacement for Microsoft PowerToys, written in Rust: 44 Windows utilities in one tiny process.",
+    "stars": 1908,
+    "created": 1798376500,
+    "gain": 921,
+    "hours": 22,
+    "language": "Rust"
+   }
+  ],
+  "weekly": [
+   {
+    "repo": "zhinea/tinydroid",
+    "url": "https://github.com/zhinea/tinydroid",
+    "description": "An entire Android emulator in 50 MB of RAM. Runs Android 11 apps in one process, without a virtual machine, on Windows, Linux and in the browser.",
+    "stars": 6206,
+    "created": 1798431634,
+    "language": "Rust"
+   },
+   {
+    "repo": "DeadInternetStudios/wet-pixels",
+    "url": "https://github.com/DeadInternetStudios/wet-pixels",
+    "description": "Pixel art, solved. With dynamic lighting. An AI agent skill and Python toolkit for any game engine, with real-time 3D lighting and weather in Godot.",
+    "stars": 6082,
+    "created": 1798651319,
+    "language": "Python"
+   },
+   {
+    "repo": "NarYuki/Droidmony",
+    "url": "https://github.com/NarYuki/Droidmony",
+    "description": "HarmonyOS as an ordinary app on arm64 Android phones: no VM, no root",
+    "stars": 3890,
+    "created": 1798445124,
+    "language": "Kotlin"
+   },
+   {
+    "repo": "colombo-77/Trapman",
+    "url": "https://github.com/colombo-77/Trapman",
+    "description": "Endless honeypot maze for AI attack agents",
+    "stars": 3418,
+    "created": 1798491598,
+    "language": "JavaScript"
+   },
+   {
+    "repo": "constantterm/gln",
+    "url": "https://github.com/constantterm/gln",
+    "description": "",
+    "stars": 3187,
+    "created": 1798524622,
+    "language": "Lean"
+   },
+   {
+    "repo": "mino-minomushi/NatuPy",
+    "url": "https://github.com/mino-minomushi/NatuPy",
+    "description": "自然な乳揺れを、科学する。Natural Breast Motion Physics in Python",
+    "stars": 3029,
+    "created": 1798528814,
+    "language": "Python"
+   },
+   {
+    "repo": "anomalyco/bleed",
+    "url": "https://github.com/anomalyco/bleed",
+    "description": "A design tool in your browser. Layout, photo editing, live shaders, and code on one canvas, for people and agents. Free, no account.",
+    "stars": 2739,
+    "created": 1798555664
+   },
+   {
+    "repo": "chayanforyou/OpenScanner",
+    "url": "https://github.com/chayanforyou/OpenScanner",
+    "description": "A free, open source alternative to paid scanner apps. Scan, clean up, edit and share documents on Android and iOS, fully offline. No account, no ads.",
+    "stars": 2654,
+    "created": 1798712146,
+    "language": "Kotlin"
+   }
+  ]
+ }
+}
